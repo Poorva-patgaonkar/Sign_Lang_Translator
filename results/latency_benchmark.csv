@@ -1,0 +1,8 @@
+Stage,Mean Latency (ms),p95 Latency (ms),FPS
+MediaPipe Hand Tracking (720p),25.29,36.66,
+Landmark Normalization (30 frames),0.8,1.49,
+Model: PyTorch Float32,8.13,14.04,
+Model: ONNX Runtime Float32,2.37,2.73,
+Model: ONNX INT8 Quantized,3.3,5.31,
+HUD Drawing & Smoothing,1.1,2.06,
+End-to-End Pipeline (ONNX INT8),29.69,34.15,33.7

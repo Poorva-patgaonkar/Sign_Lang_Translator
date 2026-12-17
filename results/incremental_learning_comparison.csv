@@ -1,0 +1,4 @@
+Condition,Old-Class Accuracy (%),New-Class Accuracy (%),Catastrophic Forgetting (Δ Acc)
+Initial Model (Before Incremental),70.28,0.0,0.0%
+Scenario A: Naive Fine-Tuning (No Rehearsal),0.0,100.0,-70.28%
+Scenario B: Continual Learning (With Rehearsal Buffer),60.0,83.33,-10.28%

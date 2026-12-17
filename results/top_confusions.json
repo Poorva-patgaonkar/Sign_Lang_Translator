@@ -1,0 +1,42 @@
+[
+  {
+    "true_class": "K",
+    "predicted_class": "8",
+    "error_count": 20
+  },
+  {
+    "true_class": "R",
+    "predicted_class": "U",
+    "error_count": 14
+  },
+  {
+    "true_class": "L",
+    "predicted_class": "7",
+    "error_count": 12
+  },
+  {
+    "true_class": "M",
+    "predicted_class": "N",
+    "error_count": 10
+  },
+  {
+    "true_class": "T",
+    "predicted_class": "S",
+    "error_count": 10
+  },
+  {
+    "true_class": "A",
+    "predicted_class": "S",
+    "error_count": 9
+  },
+  {
+    "true_class": "V",
+    "predicted_class": "R",
+    "error_count": 7
+  },
+  {
+    "true_class": "A",
+    "predicted_class": "T",
+    "error_count": 6
+  }
+]

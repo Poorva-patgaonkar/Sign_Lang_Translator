@@ -1,0 +1,26 @@
+{
+  "CNN-LSTM": {
+    "best_val_acc": 0.9450980392156862,
+    "best_epoch": 35,
+    "training_time_sec": 881.1258141994476,
+    "test_acc": 0.9019607843137255
+  },
+  "SingleFrameMLP": {
+    "best_val_acc": 0.8666666666666667,
+    "best_epoch": 24,
+    "training_time_sec": 135.42140698432922,
+    "test_acc": 0.7794117647058824
+  },
+  "PureCNN": {
+    "best_val_acc": 0.865686274509804,
+    "best_epoch": 10,
+    "training_time_sec": 131.15511417388916,
+    "test_acc": 0.8480392156862745
+  },
+  "PureLSTM": {
+    "best_val_acc": 0.8264705882352941,
+    "best_epoch": 23,
+    "training_time_sec": 378.91310358047485,
+    "test_acc": 0.7970588235294118
+  }
+}

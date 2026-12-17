@@ -1,0 +1,4 @@
+Method,Old-Class Retention (%),New-Class Accuracy (%),Overall Accuracy (%),Forgetting Delta (%)
+Before Adding New Signs,88.89,0.0,78.43,0.0
+Naive Fine-Tuning (No Rehearsal),3.0,100.0,14.41,85.89
+Exemplar Rehearsal (Ours),77.0,100.0,79.71,11.89

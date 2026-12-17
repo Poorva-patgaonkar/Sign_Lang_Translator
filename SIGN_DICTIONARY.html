@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indian Sign Language (ISL) Visual Gesture Dictionary</title>
+<style>
+  :root {
+    --bg-primary: #12141a;
+    --bg-secondary: #1a1e28;
+    --card-bg: #222736;
+    --text-primary: #f0f3f8;
+    --text-secondary: #9aa4b8;
+    --accent: #3b82f6;
+    --accent-green: #10b981;
+    --accent-orange: #f59e0b;
+    --border: #2e3648;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    padding: 30px;
+    line-height: 1.5;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 25px;
+  }
+  h1 { font-size: 2.2rem; margin-bottom: 8px; color: #60a5fa; }
+  p.subtitle { color: var(--text-secondary); font-size: 1.05rem; }
+  .nav-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0 35px 0;
+  }
+  .tab-btn {
+    background: var(--bg-secondary);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+    padding: 10px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: all 0.2s;
+  }
+  .tab-btn.active, .tab-btn:hover {
+    background: var(--accent);
+    color: white;
+    border-color: var(--accent);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.15s, border-color 0.15s;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    border-color: #3b82f6;
+  }
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .sign-label {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #93c5fd;
+  }
+  .sign-type {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+  .badge-alphabet { background: rgba(59, 130, 246, 0.2); color: #60a5fa; }
+  .badge-digit { background: rgba(16, 185, 129, 0.2); color: #34d399; }
+  .badge-word { background: rgba(245, 158, 11, 0.2); color: #fbbf24; }
+  .posture-title {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .posture-desc {
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    color: #e2e8f0;
+  }
+  .finger-status {
+    background: var(--bg-secondary);
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 0.82rem;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    text-align: center;
+    gap: 4px;
+  }
+  .finger-col {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .f-name { color: var(--text-secondary); font-size: 0.72rem; }
+  .f-state { font-weight: 700; }
+  .f-up { color: #34d399; }
+  .f-down { color: #94a3b8; }
+  .f-half { color: #fbbf24; }
+  .motion-box {
+    margin-top: 10px;
+    background: rgba(245, 158, 11, 0.1);
+    border-left: 3px solid var(--accent-orange);
+    padding: 8px 10px;
+    font-size: 0.85rem;
+    color: #fde68a;
+  }
+  .section-title {
+    font-size: 1.4rem;
+    margin: 40px 0 20px 0;
+    color: #e2e8f0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Indian Sign Language (ISL) Gesture Reference Dictionary</h1>
+  <p class="subtitle">Complete technical guide to the 51 classes (A–Z, 0–9, and 15 dynamic words) recognized by the model.</p>
+</header>
+
+<!-- Dynamic Words Section -->
+<h2 class="section-title">🌟 15 Core Dynamic Word Signs (Vocabulary)</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">hello</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Open right hand, all 5 fingers fully extended and spread.</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Hold hand near temple/head level and wave palm side-to-side twice.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">thank you</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Flat right hand, palm facing body, fingers together.</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Fingertips touch chin, then sweep forward and downward toward camera.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">please</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Both hands flat, fingers together, palms facing inward toward chest.</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Rub palms in circular motions over chest twice.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">help</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Left hand flat palm up; Right hand in a fist with thumb up.</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Right fist placed on left palm, both hands lifted upward together.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">water</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">'W' handshape (Index, Middle, Ring extended upright; Thumb holds pinky).</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Index finger of 'W' hand taps side of chin twice.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">food</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Right hand 'pinched' / grouped (all fingertips touching the thumb tip).</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Move pinched fingertips toward mouth twice (as if eating).
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">yes</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Right hand clenched in a fist, palm facing forward.</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Nod fist up and down from the wrist (like a nodding head) twice.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">no</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Index and middle fingers extended forward.</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Snap index and middle fingers down against thumb twice.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">sorry</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Right hand clenched in a fist with knuckles facing out.</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Rub fist in small circular motions on chest.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">good</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Thumbs-up hand gesture, fingers curled into palm.</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Start near chin and push outward toward camera with thumb pointing up.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">morning</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Left forearm held horizontal (horizon); Right open hand with fingers spread.</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Right open hand rises upward behind left arm (like sunrise).
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">name</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Both hands in 'H' shape (Index and Middle fingers extended forward).</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Tap right index/middle fingers across left index/middle fingers twice.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">doctor</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Left wrist held forward palm up; Right hand index and middle fingers together.</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Right two fingers tap inside of left wrist twice (feeling pulse).
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">school</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Both hands open, flat palms.</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Clap palms together horizontally twice.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="sign-label">where</div>
+      <span class="sign-type badge-word">Dynamic Word</span>
+    </div>
+    <div class="posture-title">Hand Shape:</div>
+    <div class="posture-desc">Both hands open, palms facing upward toward ceiling.</div>
+    <div class="motion-box">
+      <strong>Motion:</strong> Shrug hands side-to-side outward inquiringly twice.
+    </div>
+  </div>
+
+</div>
+
+<!-- Static Alphabets Section -->
+<h2 class="section-title">🔤 26 Static Alphabets (Finger-Spelling A–Z)</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="card-header"><div class="sign-label">A</div><span class="sign-type badge-alphabet">Alphabet</span></div>
+    <div class="posture-desc">Fist with thumb resting upright against side of index finger.</div>
+    <div class="finger-status">
+      <div class="finger-col"><span class="f-name">Thumb</span><span class="f-state f-up">UP</span></div>
+      <div class="finger-col"><span class="f-name">Index</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Mid</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Ring</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Pinky</span><span class="f-state f-down">CURL</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><div class="sign-label">B</div><span class="sign-type badge-alphabet">Alphabet</span></div>
+    <div class="posture-desc">Four fingers straight up together, thumb folded across palm.</div>
+    <div class="finger-status">
+      <div class="finger-col"><span class="f-name">Thumb</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Index</span><span class="f-state f-up">UP</span></div>
+      <div class="finger-col"><span class="f-name">Mid</span><span class="f-state f-up">UP</span></div>
+      <div class="finger-col"><span class="f-name">Ring</span><span class="f-state f-up">UP</span></div>
+      <div class="finger-col"><span class="f-name">Pinky</span><span class="f-state f-up">UP</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><div class="sign-label">C</div><span class="sign-type badge-alphabet">Alphabet</span></div>
+    <div class="posture-desc">Hand curved into a 'C' cup shape, fingers together and thumb curved.</div>
+    <div class="finger-status">
+      <div class="finger-col"><span class="f-name">Thumb</span><span class="f-state f-half">HALF</span></div>
+      <div class="finger-col"><span class="f-name">Index</span><span class="f-state f-half">HALF</span></div>
+      <div class="finger-col"><span class="f-name">Mid</span><span class="f-state f-half">HALF</span></div>
+      <div class="finger-col"><span class="f-name">Ring</span><span class="f-state f-half">HALF</span></div>
+      <div class="finger-col"><span class="f-name">Pinky</span><span class="f-state f-half">HALF</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><div class="sign-label">D</div><span class="sign-type badge-alphabet">Alphabet</span></div>
+    <div class="posture-desc">Index finger straight up; thumb touches curled middle finger tips.</div>
+    <div class="finger-status">
+      <div class="finger-col"><span class="f-name">Thumb</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Index</span><span class="f-state f-up">UP</span></div>
+      <div class="finger-col"><span class="f-name">Mid</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Ring</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Pinky</span><span class="f-state f-down">CURL</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><div class="sign-label">E</div><span class="sign-type badge-alphabet">Alphabet</span></div>
+    <div class="posture-desc">All fingers curled tight down, thumb curled across beneath them.</div>
+    <div class="finger-status">
+      <div class="finger-col"><span class="f-name">Thumb</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Index</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Mid</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Ring</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Pinky</span><span class="f-state f-down">CURL</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><div class="sign-label">F</div><span class="sign-type badge-alphabet">Alphabet</span></div>
+    <div class="posture-desc">Index and thumb touch in a circle; Middle, Ring, Pinky extended UP.</div>
+    <div class="finger-status">
+      <div class="finger-col"><span class="f-name">Thumb</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Index</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Mid</span><span class="f-state f-up">UP</span></div>
+      <div class="finger-col"><span class="f-name">Ring</span><span class="f-state f-up">UP</span></div>
+      <div class="finger-col"><span class="f-name">Pinky</span><span class="f-state f-up">UP</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><div class="sign-label">I</div><span class="sign-type badge-alphabet">Alphabet</span></div>
+    <div class="posture-desc">Pinky finger straight up; all other fingers closed into a fist.</div>
+    <div class="finger-status">
+      <div class="finger-col"><span class="f-name">Thumb</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Index</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Mid</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Ring</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Pinky</span><span class="f-state f-up">UP</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><div class="sign-label">L</div><span class="sign-type badge-alphabet">Alphabet</span></div>
+    <div class="posture-desc">Thumb and Index finger forming a 90-degree 'L' shape.</div>
+    <div class="finger-status">
+      <div class="finger-col"><span class="f-name">Thumb</span><span class="f-state f-up">OUT</span></div>
+      <div class="finger-col"><span class="f-name">Index</span><span class="f-state f-up">UP</span></div>
+      <div class="finger-col"><span class="f-name">Mid</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Ring</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Pinky</span><span class="f-state f-down">CURL</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><div class="sign-label">V</div><span class="sign-type badge-alphabet">Alphabet</span></div>
+    <div class="posture-desc">Index and Middle fingers extended spread apart ('V' shape).</div>
+    <div class="finger-status">
+      <div class="finger-col"><span class="f-name">Thumb</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Index</span><span class="f-state f-up">UP</span></div>
+      <div class="finger-col"><span class="f-name">Mid</span><span class="f-state f-up">UP</span></div>
+      <div class="finger-col"><span class="f-name">Ring</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Pinky</span><span class="f-state f-down">CURL</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><div class="sign-label">W</div><span class="sign-type badge-alphabet">Alphabet</span></div>
+    <div class="posture-desc">Index, Middle, and Ring fingers extended spread ('W' shape).</div>
+    <div class="finger-status">
+      <div class="finger-col"><span class="f-name">Thumb</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Index</span><span class="f-state f-up">UP</span></div>
+      <div class="finger-col"><span class="f-name">Mid</span><span class="f-state f-up">UP</span></div>
+      <div class="finger-col"><span class="f-name">Ring</span><span class="f-state f-up">UP</span></div>
+      <div class="finger-col"><span class="f-name">Pinky</span><span class="f-state f-down">CURL</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><div class="sign-label">Y</div><span class="sign-type badge-alphabet">Alphabet</span></div>
+    <div class="posture-desc">Thumb and Pinky extended out (shaka/phone gesture); others curled.</div>
+    <div class="finger-status">
+      <div class="finger-col"><span class="f-name">Thumb</span><span class="f-state f-up">OUT</span></div>
+      <div class="finger-col"><span class="f-name">Index</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Mid</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Ring</span><span class="f-state f-down">CURL</span></div>
+      <div class="finger-col"><span class="f-name">Pinky</span><span class="f-state f-up">OUT</span></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Digits Section -->
+<h2 class="section-title">🔢 10 Numerals (Digits 0–9)</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="card-header"><div class="sign-label">0</div><span class="sign-type badge-digit">Digit</span></div>
+    <div class="posture-desc">Fingertips curled touching thumb tip forming a closed zero ring.</div>
+  </div>
+  <div class="card">
+    <div class="card-header"><div class="sign-label">1</div><span class="sign-type badge-digit">Digit</span></div>
+    <div class="posture-desc">Index finger straight up alone; other fingers closed into fist.</div>
+  </div>
+  <div class="card">
+    <div class="card-header"><div class="sign-label">2</div><span class="sign-type badge-digit">Digit</span></div>
+    <div class="posture-desc">Index and Middle fingers straight up together or in V.</div>
+  </div>
+  <div class="card">
+    <div class="card-header"><div class="sign-label">3</div><span class="sign-type badge-digit">Digit</span></div>
+    <div class="posture-desc">Index, Middle, and Ring fingers straight up; Pinky held by thumb.</div>
+  </div>
+  <div class="card">
+    <div class="card-header"><div class="sign-label">4</div><span class="sign-type badge-digit">Digit</span></div>
+    <div class="posture-desc">All 4 fingers straight up; thumb folded across palm.</div>
+  </div>
+  <div class="card">
+    <div class="card-header"><div class="sign-label">5</div><span class="sign-type badge-digit">Digit</span></div>
+    <div class="posture-desc">All 5 fingers and thumb fully extended and spread (open palm).</div>
+  </div>
+  <div class="card">
+    <div class="card-header"><div class="sign-label">6</div><span class="sign-type badge-digit">Digit</span></div>
+    <div class="posture-desc">Thumb extended out alone; other four fingers curled.</div>
+  </div>
+  <div class="card">
+    <div class="card-header"><div class="sign-label">7</div><span class="sign-type badge-digit">Digit</span></div>
+    <div class="posture-desc">Thumb and Index finger extended out (like 'L' or 7).</div>
+  </div>
+  <div class="card">
+    <div class="card-header"><div class="sign-label">8</div><span class="sign-type badge-digit">Digit</span></div>
+    <div class="posture-desc">Thumb, Index, and Middle fingers extended.</div>
+  </div>
+  <div class="card">
+    <div class="card-header"><div class="sign-label">9</div><span class="sign-type badge-digit">Digit</span></div>
+    <div class="posture-desc">Thumb, Index, Middle, and Ring fingers extended; Pinky curled.</div>
+  </div>
+
+</div>
+
+</body>
+</html>

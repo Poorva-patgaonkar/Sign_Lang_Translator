@@ -1,0 +1,5 @@
+Model,Overall Test Acc (%),Static Signs Acc (%),Dynamic Signs Acc (%),Macro Precision,Macro Recall,Macro F1-Score,Mean Confidence
+CNN-LSTM,90.2,86.11,100.0,0.9028,0.902,0.8894,0.8748
+SingleFrameMLP,77.94,75.97,82.67,0.78,0.7794,0.769,0.6935
+PureCNN,84.8,78.47,100.0,0.8056,0.848,0.8109,0.8024
+PureLSTM,79.71,71.25,100.0,0.7693,0.7971,0.7592,0.7453

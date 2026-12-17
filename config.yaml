@@ -1,0 +1,119 @@
+data:
+  sequence_length: 30
+  fps: 30
+  num_hands: 2
+  landmarks_per_hand: 21
+  coords_per_landmark: 3
+  total_features: 126
+  data_dir: "data"
+  signers:
+    train: ["signer_1", "signer_2", "signer_3"]
+    val: ["signer_4"]
+    test: ["signer_5"]
+
+vocabulary:
+  static_alphabets:
+    - "A"
+    - "B"
+    - "C"
+    - "D"
+    - "E"
+    - "F"
+    - "G"
+    - "H"
+    - "I"
+    - "J"
+    - "K"
+    - "L"
+    - "M"
+    - "N"
+    - "O"
+    - "P"
+    - "Q"
+    - "R"
+    - "S"
+    - "T"
+    - "U"
+    - "V"
+    - "W"
+    - "X"
+    - "Y"
+    - "Z"
+  static_digits:
+    - "0"
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+    - "5"
+    - "6"
+    - "7"
+    - "8"
+    - "9"
+  dynamic_words:
+    - "hello"
+    - "thank you"
+    - "please"
+    - "help"
+    - "water"
+    - "food"
+    - "yes"
+    - "no"
+    - "sorry"
+    - "good"
+    - "morning"
+    - "name"
+    - "doctor"
+    - "school"
+    - "where"
+
+preprocessing:
+  normalize_wrist: true
+  scale_hand_size: true
+  interpolate_missing: true
+  augment:
+    rotation_deg: 12.0
+    scale_range: [0.88, 1.12]
+    jitter_sigma: 0.012
+    time_warp_factor: 0.15
+    frame_drop_prob: 0.05
+
+model:
+  name: "cnn_lstm"
+  conv_channels: [160]
+  conv_kernel_size: [3, 5]
+  lstm_hidden_size: 128
+  lstm_num_layers: 2
+  lstm_bidirectional: true
+  dropout: 0.25
+  fc_hidden_size: 128
+
+training:
+  batch_size: 64
+  epochs: 40
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  patience_early_stopping: 10
+  patience_reduce_lr: 4
+  reduce_lr_factor: 0.5
+  seed: 42
+
+inference:
+  confidence_threshold: 0.35
+  smoothing_window: 5
+  min_consecutive_detections: 3
+  debounce_frames: 15
+  no_hand_boundary_frames: 8
+  uncertain_message: "Please repeat"
+
+tts:
+  enabled: true
+  engine: "winrt"
+  fallback: "pyttsx3/gTTS"
+  rate: 150
+  volume: 1.0
+
+paths:
+  models_dir: "models"
+  results_dir: "results"
+  data_dir: "data"

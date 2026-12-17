@@ -1,0 +1,16 @@
+{
+  "label_to_idx": {
+    "hello": 0,
+    "help": 1,
+    "thank you": 2,
+    "Hello, how are you?": 3,
+    "May I help you?": 4
+  },
+  "idx_to_label": {
+    "0": "hello",
+    "1": "help",
+    "2": "thank you",
+    "3": "Hello, how are you?",
+    "4": "May I help you?"
+  }
+}
